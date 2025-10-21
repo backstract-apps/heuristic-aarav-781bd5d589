@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: heuristic-aarav-781bd5d589-srv
+spec:
+  selector:
+    app: heuristic-aarav-781bd5d589
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
